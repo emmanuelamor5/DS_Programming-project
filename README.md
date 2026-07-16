@@ -1,5 +1,3 @@
-# ICS 4104: Distributed Systems - Assignment 1
-
 ## Customizable Load Balancer with Consistent Hashing
 
 A distributed load balancing system that routes client requests across multiple server replicas using a consistent hashing algorithm. The system automatically maintains N server replicas, handles failures by spawning replacements, and provides HTTP APIs for dynamic scaling.
