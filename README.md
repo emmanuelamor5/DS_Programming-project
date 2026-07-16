@@ -580,11 +580,10 @@ Request 123456 → S-recovery-1 (after recovery — reassigned to new server)
 ---
 
 ## Authors
-
-Distributed Systems course project, ICS 4104.
+Emmanuel Ochieng
+Derrick Kimutai
+Michael Katua
 
 ---
 
-*Submitted in partial fulfillment of the requirements for ICS 4104: Distributed Systems.*
 
-*Date: April 2024*
