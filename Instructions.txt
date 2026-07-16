@@ -1,0 +1,27 @@
+Repository Structure:
+
+Ensure your repository is well-organized with clear folder structures.
+Include all source code files required to run your project.
+README File:
+
+Provide a comprehensive README file that includes an overview of the project, installation instructions, usage guidelines, and any dependencies.
+Clearly state the purpose of the project and provide any necessary context or background information.
+Code Documentation:
+
+Ensure your code is well-documented with comments explaining key sections and functions.
+Follow consistent naming conventions and coding standards.
+Testing:
+
+Include test cases in your repository and ensure they cover the key functionalities of your project.
+Provide instructions on how to run the tests.
+Deployment Instructions:
+
+Include detailed instructions on how to deploy your project if applicable.
+Ensure all necessary files and dependencies are included and clearly mentioned.
+Additional Materials:
+
+Add any other materials relevant to your project such as datasets, images, or external libraries in your repository.
+Repository Visibility:
+
+Make sure your repository is public or provide access to the reviewers if it is private.
+Ensure the repository link is correct and accessible.
